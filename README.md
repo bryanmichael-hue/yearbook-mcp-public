@@ -1,5 +1,7 @@
 # yearbook-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bryanmichael-hue-yearbook-mcp-public-f0a29b3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bryanmichael-hue-yearbook-mcp-public-f0a29b3c)
+
 Public docs + issue tracker for the **e-yearbook.com** MCP (Model Context
 Protocol) server. The server lets any MCP-aware AI agent search over
 300,000 U.S. yearbooks indexed by name.
